@@ -13,14 +13,19 @@ public class Producto {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    
+   @Column(name = "nombre_marca")
+    private String nombre;
 
-    private String nombre;       
-    private Double precio;       
-    private Integer cantidad;    
-    private String descripcion;   
+    @Column(name = "precio_productor")
+    private Double precio;
 
+    @Column(name = "stock")
+    private Integer cantidad;  
+    private String descripcion;
+    
     public Producto() {}
-
+    
     public Producto(Long id, String nombre, Double precio, Integer cantidad, String descripcion) {
         this.id = id;
         this.nombre = nombre;
