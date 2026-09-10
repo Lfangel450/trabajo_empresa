@@ -21,7 +21,7 @@ public class TrabajoEmpresaApplication {
         properties.setProperty("spring.datasource.password", "Placa63389."); // Si tienes contraseña en Heidi, ponla aquí dentro de las comillas
         
         // Configuración para que Hibernate maneje la tabla automáticamente
-        properties.setProperty("spring.jpa.hibernate.ddl-auto", "update");
+        properties.setProperty("spring.jpa.hibernate.ddl-auto", "create");
         properties.setProperty("spring.jpa.properties.hibernate.dialect", "org.hibernate.dialect.MySQLDialect");
         properties.setProperty("spring.jpa.show-sql", "true");
         
